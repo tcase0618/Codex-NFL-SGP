@@ -166,6 +166,13 @@ def staff_matches(current, reviewed):
     expected = {role: (coach_identity(record["name"]), (record["title"] or "").casefold())
                 for role, record in reviewed["staff"].items() if record["name"]}
     actual = {c["role"]: (coach_identity(c["name"]), c["title"].casefold()) for c in current["staff"]}
+    interim = reviewed["staff"].get("defensive_coordinator", {})
+    if ("defensive_coordinator" not in actual
+            and interim.get("status") == "INTERIM_OFFICIAL_ANNOUNCEMENT"
+            and interim.get("name") and interim.get("title", "").casefold().startswith("interim ")
+            and any(s.get("reference") and s.get("sha256") and s.get("observed_at")
+                    for s in interim.get("sources", []))):
+        actual["defensive_coordinator"] = expected["defensive_coordinator"]
     return expected == actual
 
 
@@ -316,8 +323,10 @@ def run(config, force_context=False):
                 if staff_matches(directory,coaching[team]):
                     reviewed_coaching=copy.deepcopy(coaching[team])
                     reviewed_coaching["directory_verified_at"]=directory["directory_source"]["observed_at"]
-                    for role in reviewed_coaching["staff"].values():
-                        role["sources"][0]=directory["directory_source"]
+                    directory_roles = {item["role"] for item in directory["staff"]}
+                    for role_name, role in reviewed_coaching["staff"].items():
+                        if role_name in directory_roles:
+                            role["sources"][0]=directory["directory_source"]
                     profile=attach_coaching(profile,reviewed_coaching)
                 else:
                     blocking.append("coaching staff changed or unavailable; source review required")

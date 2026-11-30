@@ -70,6 +70,22 @@ def test_staff_changes_and_explicit_no_dc_are_distinguished():
     assert not staff_matches(current,reviewed)
 
 
+def test_official_interim_dc_can_be_verified_when_directory_omits_role():
+    current = {"staff": [{"role": "head_coach", "name": "Coach", "title": "Head Coach"}]}
+    reviewed = {"staff": {
+        "head_coach": {"name": "Coach", "title": "Head Coach"},
+        "defensive_coordinator": {"name": "Interim Coach", "title": "Interim Defensive Coordinator",
+                                  "status": "INTERIM_OFFICIAL_ANNOUNCEMENT", "sources": [
+                                      {"reference": "https://club.example/news", "sha256": "abc",
+                                       "observed_at": "2026-11-30T13:00:00Z"}]},
+    }}
+    assert staff_matches(current, reviewed)
+    reviewed["staff"]["defensive_coordinator"]["sources"] = []
+    assert not staff_matches(current, reviewed)
+    reviewed["staff"]["defensive_coordinator"]["status"] = "UNCONFIRMED"
+    assert not staff_matches(current, reviewed)
+
+
 def test_refreshes_cannot_overlap_and_lock_releases_after_failure(tmp_path):
     path=tmp_path/"run.lock"
     with single_run(path):
