@@ -108,7 +108,7 @@ def _nfl_box_by_event(eid):
     sc = {t["team"]["abbreviation"]: int(t.get("score", 0) or 0) for t in c["competitors"]}
     return pl, sc, c["status"]["type"]["completed"]
 
-ALIAS = {"LA": "LAR"}
+ALIAS = {"LA": "LAR", "WAS": "WSH"}
 
 def grade_slot_rows(path):
     rows = [json.loads(l) for l in open(path)]
