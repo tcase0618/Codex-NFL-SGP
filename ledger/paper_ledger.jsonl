@@ -207,3 +207,10 @@
 {"type": "ticket", "slot": "2026-12-06 13:00ET", "game_id": "2026_13_WAS_TEN", "name": "3-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T17:00:45.132462+00:00"}
 {"type": "ticket", "slot": "2026-12-06 13:00ET", "game_id": "2026_13_WAS_TEN", "name": "5-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T17:00:45.132462+00:00"}
 {"type": "ticket", "slot": "2026-12-06 13:00ET", "game_id": "2026_13_WAS_TEN", "name": "8-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T17:00:45.132462+00:00"}
+{"type": "ticket", "slot": "2026-12-06 16:05ET", "game_id": "2026_13_MIA_DEN", "name": "3-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T20:07:00.587372+00:00"}
+{"type": "ticket", "slot": "2026-12-06 16:05ET", "game_id": "2026_13_MIA_DEN", "name": "5-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T20:07:00.587372+00:00"}
+{"type": "ticket", "slot": "2026-12-06 16:05ET", "game_id": "2026_13_MIA_DEN", "name": "8-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T20:07:00.587372+00:00"}
+{"type": "ticket", "slot": "2026-12-06 16:05ET", "game_id": "2026_13_PHI_ARI", "name": "3-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T20:07:00.587372+00:00"}
+{"type": "ticket", "slot": "2026-12-06 16:05ET", "game_id": "2026_13_PHI_ARI", "name": "5-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T20:07:00.587372+00:00"}
+{"type": "ticket", "slot": "2026-12-06 16:05ET", "game_id": "2026_13_PHI_ARI", "name": "8-leg", "status": "PASS", "note": "no qualifying combination within exposure cap", "logged_at": "2026-12-06T20:07:00.587372+00:00"}
+{"type": "ticket", "slot": "2026-12-06 16:05ET", "game_id": "2026_13_BUF_NE", "status": "PASS", "note": "QB check: home QB Drake Maye Out", "logged_at": "2026-12-06T20:07:00.587372+00:00"}
