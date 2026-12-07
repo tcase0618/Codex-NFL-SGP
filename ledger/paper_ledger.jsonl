@@ -220,3 +220,4 @@
 {"type": "ticket", "slot": "2026-12-06 20:20ET", "game_id": "2026_13_CAR_MIN", "name": "3-leg", "status": "PASS", "note": "sgp_combos crashed: KeyError 'team'", "logged_at": "2026-12-07T00:21:20.820933+00:00"}
 {"type": "ticket", "slot": "2026-12-06 20:20ET", "game_id": "2026_13_CAR_MIN", "name": "5-leg", "status": "PASS", "note": "sgp_combos crashed: KeyError 'team'", "logged_at": "2026-12-07T00:21:20.820933+00:00"}
 {"type": "ticket", "slot": "2026-12-06 20:20ET", "game_id": "2026_13_CAR_MIN", "name": "8-leg", "status": "PASS", "note": "sgp_combos crashed: KeyError 'team'", "logged_at": "2026-12-07T00:21:20.820933+00:00"}
+{"type": "ticket", "slot": "2026-12-07 20:15ET", "game_id": "2026_13_DAL_SEA", "status": "PASS", "note": "QB check: home QB Drew Lock Injured Reserve", "logged_at": "2026-12-07T23:01:56.974300+00:00"}
